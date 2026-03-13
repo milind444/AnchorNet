@@ -1,0 +1,13 @@
+mean_key_interval,std_key_interval,burst_typing,mouse_entropy,mouse_activity,label
+0.18,0.05,120,42.3,1800,focused
+0.21,0.06,110,40.1,1700,focused
+0.35,0.12,60,75.2,3100,drifting
+0.38,0.15,55,80.4,3400,drifting
+0.52,0.20,20,95.1,4200,overloaded
+0.49,0.18,25,90.6,4000,overloaded
+0.80,0.30,5,10.2,200,idle
+0.75,0.28,8,12.5,250,idle
+0.17,0.04,130,38.9,1600,focused
+0.33,0.10,65,70.0,3000,drifting
+0.50,0.22,18,92.0,4100,overloaded
+0.78,0.29,6,11.0,230,idle
